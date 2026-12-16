@@ -1,0 +1,15 @@
+streamlit
+psycopg[binary]
+bcrypt
+plotly
+pandas
+nltk
+vaderSentiment
+torch
+transformers
+safetensors
+datasets
+accelerate
+fastapi
+uvicorn
+PyJWT
